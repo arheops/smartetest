@@ -1,3 +1,7 @@
+# This repo have no any value, it was created on request as part of job application.
+# License: 0BSD
+# Author: Alex Merkulov (c) 2026
+
 # Package Sorter
 
 A robotic arm dispatch function that sorts packages into the correct stack based on their volume and mass.
