@@ -1,6 +1,6 @@
-# This repo have no any value, it was created on request as part of job application.
-# License: 0BSD
-# Author: Alex Merkulov (c) 2026
+### This repo have no any value, it was created on request as part of job application.
+### License: 0BSD
+### Author: Alex Merkulov (c) 2026
 
 # Package Sorter
 
