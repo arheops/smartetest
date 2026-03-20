@@ -26,10 +26,13 @@ You must dispatch the packages in the following stacks:
 ## Setup
 
 ```bash
+cd /usr/src/
+git clone https://github.com/arheops/smartetest.git
+cd smartetest
 python -m venv .venv
 source .venv/bin/activate   # Linux/Mac
 .venv\Scripts\activate      # Windows
-pip install -r requirements.txt # or just pytest
+pip install -r requirements.txt # or just install pytest
 ```
 
 ## Usage
